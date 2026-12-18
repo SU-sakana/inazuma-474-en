@@ -1,0 +1,45 @@
+35 rules, 5346 rational covers
+J=74, alpha=153885653/14521248000, loss=53/35, h0=6463
+All h >= 1 verified: G(96*h) >= h
+h1=16624. All n >= 51675 verified for floor(n/94)
+A = 19 tA = 9600 V = [96, 120, 192, 240, 384, 432, 540, 720, 840, 960, 1080, 1200, 1536, 1728, 2000, 2160, 2800, 3072, 3072, 3780, 3840, 4800, 4800, 4800, 6144, 6720, 7560, 8400, 9600, 9600, 9600, 10752, 12096, 14000, 15120, 19600, 21504, 21504, 26460, 26880, 33600, 33600, 33600, 43008, 47040, 52920, 58800, 67200, 67200, 67200]
+slope=498607/47040000, liminf E_n/n >= 498607/46541393 ~ 0.0107131946
+G(480) = 6 G(539) = 6 G(540) = 7
+n=     85, h=     0, radius <= 1/86
+n=     95, h=     1, radius <= 1/97
+n=    189, h=     3, radius <= 1/193
+n=    236, h=     4, radius <= 1/241
+n=    379, h=     5, radius <= 1/385
+n=    426, h=     6, radius <= 1/433
+n=    473, h=     6, radius <= 1/480
+n=    474, h=     6, radius <= 1/481
+n=    533, h=     7, radius <= 1/541
+n=    712, h=     8, radius <= 1/721
+n=    831, h=     9, radius <= 1/841
+n=    950, h=    10, radius <= 1/961
+n=   1000, h=    10, radius <= 1/1011
+n=  10000, h=   109, radius <= 1/10110
+n= 100000, h=  1071, radius <= 1/101072
+n=1000000, h= 10713, radius <= 1/1010714
+Configurations from the archived CSV files:
+474 minus one, shifts <= 1/3 m: 380 single, 94 pair, lower bound 479/478 m
+Redesigned 473, shifts <= 60 cm: lower bound 86809/86640 m
+Redesigned 473, shifts <= 59.9 cm: lower bound 481/480 m
+Configurations from construct.py:
+474 minus one, shifts <= 1/3 m: 381 single, 93 pair, lower bound 481/480 m
+Redesigned 473, shifts <= 60 cm: lower bound 86809/86640 m
+Redesigned 473, shifts <= 59.9 cm: lower bound 481/480 m
+archived n=473, 225482 intervals, exact 1/480 at 1/960
+alternate n=473, 225682 intervals, exact 1/480 at 1/960
+archived n=474, 226073 intervals, exact 1/481 at 3/962
+alternate n=474, 226643 intervals, exact 1/481 at 1/962
+N=192, n=189, 36094 intervals, exact 1/193 at 1/386
+N=240, n=236, 56210 intervals, exact 1/241 at 1/482
+N=384, n=379, 145326 intervals, exact 1/385 at 1/770
+N=432, n=426, 182771 intervals, exact 1/433 at 1/866
+N=540, n=533, 286900 intervals, exact 1/541 at 3/1082
+N=600, n=593, 355420 intervals, exact 1/601 at 1/1202
+N=720, n=712, 512645 intervals, exact 1/721 at 1/1442
+N=840, n=831, 696871 intervals, exact 1/841 at 3/1682
+N=960, n=950, 909622 intervals, exact 1/961 at 1/1922
+PASS
